@@ -5,8 +5,8 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 const caseStudies = [
   {
     id: '1',
-    client: 'Cliente 01',
-    niche: 'E-commerce',
+    client: 'Empresa',
+    niche: 'Montagem de imoveis',
     managerImageId: 'case-1-manager',
     feedbackImageId: 'case-1-feedback',
   },
@@ -45,9 +45,9 @@ export function TestimonialsSection() {
                 </CardTitle>
               </CardHeader>
               <CardContent>
-                <div className="grid md:grid-cols-2 gap-4 items-stretch">
+                <div className="grid md:grid-cols-2 gap-4 items-center">
                   {managerImg && (
-                    <div className="relative w-full h-auto aspect-video rounded-lg overflow-hidden border border-border">
+                    <div className="relative w-full h-auto aspect-video rounded-lg overflow-hidden">
                         <Image
                             src={managerImg.imageUrl}
                             alt={managerImg.description}
@@ -58,7 +58,7 @@ export function TestimonialsSection() {
                     </div>
                   )}
                   {feedbackImg && (
-                    <div className="relative w-full h-auto aspect-video rounded-lg overflow-hidden border border-border">
+                    <div className="relative w-full h-auto aspect-video rounded-lg overflow-hidden">
                          <Image
                             src={feedbackImg.imageUrl}
                             alt={feedbackImg.description}
