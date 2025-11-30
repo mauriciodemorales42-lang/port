@@ -47,7 +47,7 @@ export function TestimonialsSection() {
               <CardContent>
                 <div className="grid md:grid-cols-2 gap-4 items-start">
                   {managerImg && (
-                    <div className="relative w-full h-auto aspect-square rounded-lg overflow-hidden">
+                    <div className="relative w-full h-auto aspect-[1.33] rounded-lg overflow-hidden">
                         <Image
                             src={managerImg.imageUrl}
                             alt={managerImg.description}
@@ -58,7 +58,7 @@ export function TestimonialsSection() {
                     </div>
                   )}
                   {feedbackImg && (
-                    <div className="relative w-full h-auto aspect-square rounded-lg overflow-hidden">
+                    <div className="relative w-full h-auto aspect-[1.33] rounded-lg overflow-hidden">
                          <Image
                             src={feedbackImg.imageUrl}
                             alt={feedbackImg.description}
