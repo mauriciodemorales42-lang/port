@@ -38,7 +38,7 @@ export function TestimonialsSection() {
           const feedbackImg = getImage(study.feedbackImageId);
 
           return (
-            <Card key={study.id} className="bg-card/70 backdrop-blur-sm border-border transition-transform duration-300 hover:-translate-y-2 hover:shadow-primary/20 shadow-xl overflow-hidden">
+            <Card key={study.id} className="bg-card/70 backdrop-blur-sm border-border -translate-y-2 shadow-primary/20 shadow-xl overflow-hidden">
               <CardHeader>
                 <CardTitle className="text-xl font-semibold text-center text-muted-foreground">
                   {study.client} - <span className="text-primary">{study.niche}</span>
