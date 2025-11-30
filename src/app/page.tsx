@@ -20,7 +20,7 @@ export default function Home() {
           Portfolio - Teixeira Mídia
         </div>
         <Image 
-          src="https://i.imgur.com/y8Q5tC5.png" 
+          src="https://i.imgur.com/bkiu4qc.png" 
           alt="Logo"
           width={40}
           height={40}
