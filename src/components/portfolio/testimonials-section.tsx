@@ -45,35 +45,27 @@ export function TestimonialsSection() {
                 </CardTitle>
               </CardHeader>
               <CardContent>
-                <div className="flex flex-col md:flex-row justify-center items-start gap-6">
+                <div className="grid md:grid-cols-2 gap-4 items-center">
                   {managerImg && (
-                    <div className="w-full md:w-auto rounded-lg overflow-hidden border border-dashed border-border flex flex-col items-center">
+                    <div className="relative w-full h-full aspect-[9/16] rounded-lg overflow-hidden border border-dashed border-border">
                         <Image
                             src={managerImg.imageUrl}
                             alt={managerImg.description}
-                            width={300}
-                            height={500}
-                            className="object-contain w-full h-auto max-w-[300px]"
+                            fill
+                            className="object-contain"
                             data-ai-hint={managerImg.imageHint}
                         />
-                        <div className="p-2 bg-background/50 w-full">
-                            <span className="text-muted-foreground text-xs text-center font-medium block">Gerenciador</span>
-                        </div>
                     </div>
                   )}
                   {feedbackImg && (
-                    <div className="w-full md:w-auto rounded-lg overflow-hidden border border-dashed border-border flex flex-col items-center">
+                    <div className="relative w-full h-full aspect-[9/16] rounded-lg overflow-hidden border border-dashed border-border">
                          <Image
                             src={feedbackImg.imageUrl}
                             alt={feedbackImg.description}
-                            width={300}
-                            height={500}
-                            className="object-contain w-full h-auto max-w-[300px]"
+                            fill
+                            className="object-contain"
                             data-ai-hint={feedbackImg.imageHint}
                         />
-                         <div className="p-2 bg-background/50 w-full">
-                            <span className="text-muted-foreground text-xs text-center font-medium block">Feedback</span>
-                        </div>
                     </div>
                   )}
                 </div>
