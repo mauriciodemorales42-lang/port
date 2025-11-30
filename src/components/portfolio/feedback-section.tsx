@@ -11,10 +11,10 @@ export function FeedbackSection() {
         {feedbackItems.map((item) => (
           <div 
             key={item.id}
-            className="flex flex-col items-center gap-4"
+            className="group flex flex-col gap-4 rounded-xl border border-border bg-card/70 p-3 shadow-lg transition-all duration-300 hover:scale-105 hover:border-primary hover:shadow-primary/20 backdrop-blur-sm"
           >
             <div
-              className="relative w-full rounded-xl overflow-hidden border border-border bg-card shadow-lg transition-transform duration-300 hover:scale-105 hover:border-primary"
+              className="relative w-full overflow-hidden rounded-lg"
             >
               <Image
                 src={item.imageUrl}
@@ -25,7 +25,7 @@ export function FeedbackSection() {
                 data-ai-hint={item.imageHint}
               />
             </div>
-            <p className="font-semibold text-center text-muted-foreground">{item.description}</p>
+            <p className="font-semibold text-center text-muted-foreground group-hover:text-primary transition-colors duration-300">{item.description}</p>
           </div>
         ))}
       </div>
