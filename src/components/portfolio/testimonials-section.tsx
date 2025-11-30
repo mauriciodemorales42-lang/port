@@ -12,8 +12,8 @@ const caseStudies = [
   },
   {
     id: '2',
-    client: 'Cliente 02',
-    niche: 'Delivery',
+    client: 'Empresa',
+    niche: 'ótica',
     managerImageId: 'case-2-manager',
     feedbackImageId: 'case-2-feedback',
   },
@@ -45,9 +45,9 @@ export function TestimonialsSection() {
                 </CardTitle>
               </CardHeader>
               <CardContent>
-                <div className="grid md:grid-cols-2 gap-4 items-center">
+                <div className="grid md:grid-cols-2 gap-4 items-start">
                   {managerImg && (
-                    <div className="relative w-full h-auto aspect-video rounded-lg overflow-hidden">
+                    <div className="relative w-full h-auto aspect-square rounded-lg overflow-hidden">
                         <Image
                             src={managerImg.imageUrl}
                             alt={managerImg.description}
@@ -58,7 +58,7 @@ export function TestimonialsSection() {
                     </div>
                   )}
                   {feedbackImg && (
-                    <div className="relative w-full h-auto aspect-video rounded-lg overflow-hidden">
+                    <div className="relative w-full h-auto aspect-square rounded-lg overflow-hidden">
                          <Image
                             src={feedbackImg.imageUrl}
                             alt={feedbackImg.description}
