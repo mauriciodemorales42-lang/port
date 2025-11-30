@@ -2,7 +2,6 @@ import { HeroSection } from '@/components/portfolio/hero-section';
 import { ValueSection } from '@/components/portfolio/value-section';
 import { TestimonialsSection } from '@/components/portfolio/testimonials-section';
 import { FeedbackSection } from '@/components/portfolio/feedback-section';
-import { PortfolioAnalyzerSection } from '@/components/portfolio/portfolio-analyzer-section';
 import { CtaSection } from '@/components/portfolio/cta-section';
 import { WhatsAppButton } from '@/components/portfolio/whatsapp-button';
 import { ScrollReveal } from '@/components/scroll-reveal';
@@ -42,10 +41,6 @@ export default function Home() {
 
         <ScrollReveal>
           <FeedbackSection />
-        </ScrollReveal>
-        
-        <ScrollReveal>
-          <PortfolioAnalyzerSection />
         </ScrollReveal>
       </main>
 
