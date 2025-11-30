@@ -47,30 +47,32 @@ export function TestimonialsSection() {
               <CardContent>
                 <div className="grid grid-cols-2 gap-4">
                   {managerImg && (
-                    <div className="relative aspect-[9/16] rounded-lg overflow-hidden border border-dashed border-border">
+                    <div className="rounded-lg overflow-hidden border border-dashed border-border">
                         <Image
                             src={managerImg.imageUrl}
                             alt={managerImg.description}
-                            fill
-                            className="object-cover"
+                            width={300}
+                            height={500}
+                            className="object-cover w-full h-auto"
                             data-ai-hint={managerImg.imageHint}
                         />
-                        <div className="absolute inset-0 flex items-end justify-center p-2 bg-gradient-to-t from-black/60 to-transparent">
-                            <span className="text-white/80 text-xs text-center font-medium">Gerenciador</span>
+                        <div className="p-2 bg-background/50">
+                            <span className="text-muted-foreground text-xs text-center font-medium block">Gerenciador</span>
                         </div>
                     </div>
                   )}
                   {feedbackImg && (
-                    <div className="relative aspect-[9/16] rounded-lg overflow-hidden border border-dashed border-border">
+                    <div className="rounded-lg overflow-hidden border border-dashed border-border">
                          <Image
                             src={feedbackImg.imageUrl}
                             alt={feedbackImg.description}
-                            fill
-                            className="object-cover"
+                            width={300}
+                            height={500}
+                            className="object-cover w-full h-auto"
                             data-ai-hint={feedbackImg.imageHint}
                         />
-                         <div className="absolute inset-0 flex items-end justify-center p-2 bg-gradient-to-t from-black/60 to-transparent">
-                            <span className="text-white/80 text-xs text-center font-medium">Feedback</span>
+                         <div className="p-2 bg-background/50">
+                            <span className="text-muted-foreground text-xs text-center font-medium block">Feedback</span>
                         </div>
                     </div>
                   )}
