@@ -106,7 +106,7 @@ export default {
         'accordion-up': 'accordion-up 0.2s ease-out',
         'fadeInDown': 'fadeInDown 1s ease-out',
         'fadeInUp': 'fadeInUp 1s ease-out 0.3s backwards',
-        'pulse': 'pulse 2s infinite',
+        'pulse': 'pulse 4s infinite',
       },
     },
   },
