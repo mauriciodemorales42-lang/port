@@ -16,7 +16,7 @@ export default function Home() {
         <button className="text-white">
           <Menu size={24} strokeWidth={1.5} />
         </button>
-        <div className="text-lg font-bold tracking-wider text-center uppercase bg-gradient-to-b from-white to-muted-foreground text-transparent bg-clip-text">
+        <div className="text-base font-bold tracking-wider text-center uppercase bg-gradient-to-b from-white to-muted-foreground text-transparent bg-clip-text">
           Portfolio - Teixeira Mídia
         </div>
         <Image 
