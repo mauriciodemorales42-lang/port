@@ -96,17 +96,12 @@ export default {
             'from': { opacity: '0', transform: 'translateY(20px)' },
             'to': { opacity: '1', transform: 'translateY(0)' },
         },
-        'pulse': {
-            '0%, 100%': { 'box-shadow': '0 0 0 0 rgba(37, 211, 102, 0.7)' },
-            '70%': { 'box-shadow': '0 0 0 15px rgba(37, 211, 102, 0)' },
-        }
       },
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
         'fadeInDown': 'fadeInDown 1s ease-out',
         'fadeInUp': 'fadeInUp 1s ease-out 0.3s backwards',
-        'pulse': 'pulse 4s infinite',
       },
     },
   },
