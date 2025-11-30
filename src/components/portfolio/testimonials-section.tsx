@@ -45,9 +45,9 @@ export function TestimonialsSection() {
                 </CardTitle>
               </CardHeader>
               <CardContent>
-                <div className="grid md:grid-cols-2 gap-4 items-center">
+                <div className="grid md:grid-cols-2 gap-4 items-stretch">
                   {managerImg && (
-                    <div className="relative w-full h-full aspect-[9/16] rounded-lg overflow-hidden border border-dashed border-border">
+                    <div className="relative w-full h-auto aspect-video rounded-lg overflow-hidden border border-border">
                         <Image
                             src={managerImg.imageUrl}
                             alt={managerImg.description}
@@ -58,7 +58,7 @@ export function TestimonialsSection() {
                     </div>
                   )}
                   {feedbackImg && (
-                    <div className="relative w-full h-full aspect-[9/16] rounded-lg overflow-hidden border border-dashed border-border">
+                    <div className="relative w-full h-auto aspect-video rounded-lg overflow-hidden border border-border">
                          <Image
                             src={feedbackImg.imageUrl}
                             alt={feedbackImg.description}
