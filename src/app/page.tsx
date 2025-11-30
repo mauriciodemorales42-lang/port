@@ -14,16 +14,16 @@ export default function Home() {
     <div className="flex flex-col min-h-screen">
       <header className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between p-4 bg-background/80 backdrop-blur-sm animate-fadeInDown">
         <button className="text-white">
-          <Menu size={16} strokeWidth={1.5} />
+          <Menu size={24} strokeWidth={1.5} />
         </button>
-        <div className="text-xl font-bold tracking-wider text-center uppercase bg-gradient-to-b from-white to-muted-foreground text-transparent bg-clip-text">
+        <div className="text-lg font-bold tracking-wider text-center uppercase bg-gradient-to-b from-white to-muted-foreground text-transparent bg-clip-text">
           Portfolio - Teixeira Mídia
         </div>
         <Image 
           src="https://i.imgur.com/bkiu4qc.png" 
           alt="Logo"
-          width={60}
-          height={60}
+          width={40}
+          height={40}
         />
       </header>
 
