@@ -11,7 +11,7 @@ export function FeedbackSection() {
         {feedbackItems.map((item) => (
           <div 
             key={item.id}
-            className="group flex flex-col gap-4 rounded-xl border border-border bg-card/70 p-3 shadow-lg transition-all duration-300 hover:scale-105 hover:border-primary hover:shadow-primary/20 backdrop-blur-sm"
+            className="flex flex-col gap-4 rounded-xl border border-primary bg-card/70 p-3 shadow-lg shadow-primary/20 backdrop-blur-sm transition-all duration-300"
           >
             <div
               className="relative w-full overflow-hidden rounded-lg"
@@ -20,12 +20,12 @@ export function FeedbackSection() {
                 src={item.imageUrl}
                 alt={item.description}
                 width={360}
-                height={640}
+                height={360}
                 className="object-contain w-full h-auto"
                 data-ai-hint={item.imageHint}
               />
             </div>
-            <p className="font-semibold text-center text-muted-foreground group-hover:text-primary transition-colors duration-300">{item.description}</p>
+            <p className="font-semibold text-center text-primary">{item.description}</p>
           </div>
         ))}
       </div>
