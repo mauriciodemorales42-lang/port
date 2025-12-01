@@ -3,7 +3,7 @@
 export function HeroSection() {
   return (
     <section className="flex flex-col items-center mb-12 md:mb-20">
-      <div className="w-full max-w-2xl aspect-video bg-card/80 border-2 border-border rounded-2xl shadow-2xl overflow-hidden backdrop-blur-sm">
+      <div className="w-full aspect-video rounded-2xl shadow-2xl overflow-hidden">
         <iframe
           src="https://player.vimeo.com/video/1142173783?background=1&autoplay=1&loop=1&muted=1&quality=1080p"
           className="w-full h-full"
