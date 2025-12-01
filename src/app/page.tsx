@@ -7,6 +7,7 @@ import { WhatsAppButton } from '@/components/portfolio/whatsapp-button';
 import { ScrollReveal } from '@/components/scroll-reveal';
 import { Menu } from 'lucide-react';
 import Image from 'next/image';
+import { ProcessSection } from '@/components/portfolio/process-section';
 
 export default function Home() {
   return (
@@ -41,6 +42,10 @@ export default function Home() {
 
         <ScrollReveal>
           <FeedbackSection />
+        </ScrollReveal>
+
+        <ScrollReveal>
+          <ProcessSection />
         </ScrollReveal>
       </main>
 
