@@ -84,13 +84,13 @@ export function HeroSection() {
           allow="autoplay; fullscreen; picture-in-picture"
           title="Vídeo de Apresentação"
         ></iframe>
-        <div className="absolute bottom-0 left-0 right-0 bg-black/30 p-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center gap-4">
-          <button onClick={handlePlayPause} className="text-white hover:text-primary transition-colors">
-            {isPlaying ? <Pause size={24} /> : <Play size={24} />}
+        <div className="absolute bottom-0 left-0 right-0 bg-black/30 p-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center gap-2">
+          <button onClick={handlePlayPause} className="text-white hover:text-primary transition-colors p-1">
+            {isPlaying ? <Pause size={20} /> : <Play size={20} />}
           </button>
           <div className="flex items-center gap-2 flex-grow">
-             <button onClick={handleMuteToggle} className="text-white hover:text-primary transition-colors">
-                {isMuted ? <VolumeX size={24} /> : <Volume2 size={24} />}
+             <button onClick={handleMuteToggle} className="text-white hover:text-primary transition-colors p-1">
+                {isMuted ? <VolumeX size={20} /> : <Volume2 size={20} />}
             </button>
             <input
               type="range"
