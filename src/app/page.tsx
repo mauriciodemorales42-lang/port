@@ -27,11 +27,13 @@ export default function Home() {
         />
       </header>
 
-      <main className="flex-grow container mx-auto px-4 mt-20">
+      <div className="mt-16">
         <ScrollReveal className="animate-fadeInUp">
           <HeroSection />
         </ScrollReveal>
-        
+      </div>
+
+      <main className="flex-grow container mx-auto px-4">
         <ScrollReveal>
           <ValueSection />
         </ScrollReveal>
