@@ -81,7 +81,7 @@ export function HeroSection() {
 
   return (
     <section className="relative w-full group mb-12 md:mb-20">
-      <div className="w-full aspect-video overflow-hidden">
+      <div className="relative w-full aspect-video overflow-hidden">
         <iframe
           ref={iframeRef}
           src="https://player.vimeo.com/video/1142173783?autoplay=1&loop=1&muted=1&quality=1080p&controls=0&background=1"
@@ -90,27 +90,27 @@ export function HeroSection() {
           allow="autoplay; fullscreen; picture-in-picture"
           title="Vídeo de Apresentação"
         ></iframe>
-      </div>
-      <div className="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-between gap-4">
-        <button
-          onClick={handlePlayPause}
-          className="text-white hover:text-primary transition-colors"
-          aria-label={isPlaying ? 'Pausar vídeo' : 'Reproduzir vídeo'}
-        >
-          {isPlaying ? <Pause size={28} /> : <Play size={28} />}
-        </button>
-        <div className="flex items-center gap-2 w-32">
-            <button onClick={handleMuteToggle} className="text-white hover:text-primary transition-colors">
-                {isMuted ? <VolumeX size={24} /> : <Volume2 size={24} />}
-            </button>
-             <Slider
-                value={[volume]}
-                onValueChange={handleVolumeChange}
-                max={1}
-                step={0.05}
-                className="w-full"
-                aria-label="Controle de volume"
-             />
+        <div className="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-between gap-4">
+          <button
+            onClick={handlePlayPause}
+            className="text-white hover:text-primary transition-colors"
+            aria-label={isPlaying ? 'Pausar vídeo' : 'Reproduzir vídeo'}
+          >
+            {isPlaying ? <Pause size={28} /> : <Play size={28} />}
+          </button>
+          <div className="flex items-center gap-2 w-32">
+              <button onClick={handleMuteToggle} className="text-white hover:text-primary transition-colors">
+                  {isMuted ? <VolumeX size={24} /> : <Volume2 size={24} />}
+              </button>
+              <Slider
+                  value={[volume]}
+                  onValueChange={handleVolumeChange}
+                  max={1}
+                  step={0.05}
+                  className="w-full"
+                  aria-label="Controle de volume"
+              />
+          </div>
         </div>
       </div>
     </section>
